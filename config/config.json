@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "test_size": 0.2,
+  "scale_features": true,
+  "model": {
+    "type": "logistic_regression",
+    "params": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "C": 1.0
+    }
+  },
+  "artifacts_dir": "artifacts",
+  "model_filename": "model_train.pkl"
+}
